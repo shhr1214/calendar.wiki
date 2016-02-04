@@ -1,2 +1,1 @@
-# ログイン機能
-https://github.com/plataformatec/devise
+* ログイン機能: https://github.com/plataformatec/devise
